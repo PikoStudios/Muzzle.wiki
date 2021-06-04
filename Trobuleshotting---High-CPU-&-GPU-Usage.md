@@ -5,9 +5,9 @@ You may notice when running an application made with Muzzle that your GPU & CPU 
 Vsync is configured at Initizaliation of Muzzle.
 So here is what you need to change:
 ```c
-InitializeApplet(SCREEN_WIDTH, SCREEN_HEIGHT, "Muzzle [CORE] - Blank Window", MUZZLE_FALSE, MUZZLE_FALSE);
+InitializeApplet(SCREEN_WIDTH, SCREEN_HEIGHT, "Window Title", MUZZLE_FALSE, MUZZLE_FALSE);
 ```
 Change that line to:
 ```c
-InitializeApplet(SCREEN_WIDTH, SCREEN_HEIGHT, "Muzzle [CORE] - Blank Window", MUZZLE_FALSE, MUZZLE_TRUE);
+InitializeApplet(SCREEN_WIDTH, SCREEN_HEIGHT, "Window Title", MUZZLE_FALSE, MUZZLE_TRUE);
 ```
