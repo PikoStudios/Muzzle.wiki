@@ -27,7 +27,7 @@ Last Updated: September 5th, 2021
 
 [View docs here]()
 
-> windows.h (Only if _WIN32 is defined): **Windows API**
+> windows.h*: **Windows API**
 
 [View docs here](https://docs.microsoft.com/en-us/windows/win32/apiindex/windows-api-list)
 
@@ -77,13 +77,18 @@ Last Updated: September 5th, 2021
 * `DEG2RAD (PI / 180)`
 * `RAD2DEG (180 / PI)`
 
+### Additional Information
+***
+
+*windows.h - Only if _WIN32 is defined
+
 ## backend.h
 **Description**: Includes important libraries and macros for Muzzle to work.
 
 ### Macros
 ***
 
-* `GLFW_INCLUDE_ES2` (If \_\_EMSCRIPTEN\_\_ is defined)
+* `GLFW_INCLUDE_ES2`*
 * `MAX_BUFFERS` ([4] or 8*)
 * `BUFFER_LENGTH` ([1024] or 2048*)
 * !`MUZZLE_ALLOW_BUFFER_HIGH`
@@ -102,6 +107,14 @@ Last Updated: September 5th, 2021
 > glfw3.h: **GLFW**
 
 [View Docs Here](https://www.glfw.org/documentation.html)
+
+### Additional Information
+***
+*2048 - Only if MUZZLE_ALLOW_BUFFER_HIGH is defined
+
+*8 - Only if MUZZLE_ALLOW_BUFFER_HIGH is defined
+
+*`GLFW_INCLUDE_ES2` - Only if \_\_EMSCRIPTEN\_\_ is defined
 
 # Core
 **Description**: Core Header Files
