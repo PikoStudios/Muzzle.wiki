@@ -1,6 +1,8 @@
 # Muzzle API Docs
 
-Last Updated: September 5th, 2021
+## ive once again changed where the docs are written in,  you can find the new docs [here](https://github.com/PikoStudios/obsidian_notes/tree/main/muzzle_notes). a Read the Docs version will be coming soon :))
+
+Last Updated: September 11th, 2021
 
 **[value]** - Default Value
 
